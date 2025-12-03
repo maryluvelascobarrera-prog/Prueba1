@@ -1,0 +1,94 @@
+/*---Estilos generales de mi pagina---*/
+body {
+font-family:Optima;
+background-color:#000000;
+color:white;
+margin:0;
+padding:0;
+}
+
+/*---Fondo y cabecera---*/
+header {
+background-image: url('ARTEVanGogh.webp');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+color: white;
+text-align:center;
+padding: 60px 20px;
+}
+
+/*---Navegacion---*/
+nav {
+background-color:#000080;
+}
+
+nav ul {
+list-style: none;
+margin:0;
+padding: 10px;
+text-align: center;
+}
+
+nav ul li {
+display:inline-block;
+margin: 0 15px;
+}
+
+nav ul li a {
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover {
+color:#FFFF00;
+}
+
+/*---Contenido principal---*/
+main {
+padding: 100px 80px;
+text-align:center;
+}
+
+main h2 {
+color:white;
+text-align:center;
+margin-bottom: 50px;
+}
+
+main h3 {
+background-image: url('VanGoghSala.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+padding: 200px 180px;
+}
+
+/*---Pie de pagina---*/
+footer {
+color:#000000
+margin-bottom: 10px;
+}
+
+/*---Clases personalizadas---*/
+.fondo-img {
+background-image: url('');
+background-size: cover;
+background-position: center;
+}
+
+.texto-claro {
+color:#6F4E37;
+}
+
+.contenedor {
+margin: 0 auto;
+padding: 20px;
+max-width: 800px;
+}
+
+h1 {
+font-size: 4.5em;
+font-style: italics;
+}
